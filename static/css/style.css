@@ -1,0 +1,141 @@
+/* ============================
+   Base Layout
+============================ */
+body {
+    background-color: #f4f6f8;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    min-height: 100vh;
+    transition: background 0.4s ease;
+}
+
+.container {
+    max-width: 960px;
+}
+
+h1 {
+    font-weight: 600;
+}
+
+/* ============================
+   Search Bar
+============================ */
+input[type="text"].form-control {
+    border-radius: 8px 0 0 8px;
+    padding: 10px 14px;
+}
+
+.btn-primary {
+    border-radius: 0 8px 8px 0;
+}
+
+/* ============================
+   Weather Card Wrapper (dynamic theme background)
+============================ */
+.weather-card-wrapper {
+    border-radius: 16px;
+    transition: background 0.5s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.weather-card-wrapper img {
+    width: 90px;
+    height: 90px;
+}
+
+/* Theme: Sunny / Clear */
+.theme-sunny {
+    background: linear-gradient(135deg, #fff6d5 0%, #ffe08a 100%);
+    color: #5c4400;
+}
+
+/* Theme: Cloudy */
+.theme-cloudy {
+    background: linear-gradient(135deg, #e8ecf1 0%, #cfd8e3 100%);
+    color: #3a4652;
+}
+
+/* Theme: Rainy */
+.theme-rainy {
+    background: linear-gradient(135deg, #d7e3f4 0%, #a9c1de 100%);
+    color: #1f3a5f;
+}
+
+/* Theme: Snowy */
+.theme-snowy {
+    background: linear-gradient(135deg, #f0f4f8 0%, #dbe6ee 100%);
+    color: #2c3e50;
+}
+
+/* Theme: Default fallback */
+.theme-default {
+    background: linear-gradient(135deg, #f4f6f8 0%, #e2e6ea 100%);
+    color: #333;
+}
+
+/* ============================
+   Individual Metric Cards
+============================ */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-title {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.recommendation-card {
+    background-color: #fff9e6;
+}
+
+.recommendation-card .fw-bold {
+    font-size: 1.05rem;
+}
+
+/* ============================
+   Search History
+============================ */
+.list-group-item a {
+    color: #0d6efd;
+    font-weight: 500;
+}
+
+.list-group-item {
+    border-radius: 8px !important;
+    margin-bottom: 4px;
+    border: 1px solid #eee !important;
+}
+
+/* ============================
+   Loading Spinner (used with AJAX step later)
+============================ */
+.spinner-overlay {
+    display: none;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.spinner-overlay.active {
+    display: block;
+}
+
+/* ============================
+   Responsive Tweaks
+============================ */
+@media (max-width: 576px) {
+    .weather-card-wrapper h2 {
+        font-size: 1.4rem;
+    }
+
+    .card h3 {
+        font-size: 1.2rem;
+    }
+}
